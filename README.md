@@ -5,6 +5,7 @@
 [![npm](https://img.shields.io/npm/v/crypto-uid.svg?style=flat-square)](https://www.npmjs.com/package/crypto-uid)
 ![Tests](https://img.shields.io/github/actions/workflow/status/rolandjitsu/uid/test.yml?branch=main&style=flat-square&label=tests)
 [![coverage](https://img.shields.io/coveralls/github/rolandjitsu/uid/main?style=flat-square)](https://coveralls.io/github/rolandjitsu/uid?branch=main)
+[![Barnacle](https://api.barnacleci.dev/badge/rolandjitsu/uid.svg?style=flat-square)](https://app.barnacleci.dev/rolandjitsu/uid)
 
 This package is a mirror of [uid-safe](https://github.com/crypto-utils/uid-safe), but meant to be used in a browser env.
 Additionally, it comes bundled with [TypeScript](https://www.typescriptlang.org) typings.
